@@ -17,7 +17,7 @@ python -m pip install -r requirements.txt
 mkdir -p shots
 ```
 
-Windows PowerShell 可用 `py -m venv .venv` 和 `.\\.venv\\Scripts\\Activate.ps1` 创建并启用环境。
+Windows PowerShell 可用 `py -m venv .venv` 和 `.\.venv\Scripts\Activate.ps1` 创建并启用环境。
 
 把几段视频放进 shots，例如 11.mp4、12.mp4、13.mp4。**每镜一个文件**。工具不会自动把整部片子切成分镜。支持 MP4、MOV、MKV、WebM，默认只读指定目录的第一层。
 
